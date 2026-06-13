@@ -1,0 +1,17 @@
+name: lifx-scene-creator
+components:
+  - id: main
+    capabilities:
+      - id: refresh
+        version: 1
+    categories:
+      - name: NetworkMac
+preferences:
+  - name: apiToken
+    title: "LIFX API Token"
+    description: "Enter your LIFX API Token to sync scenes"
+    required: true
+    preferenceType: string
+    definition:
+      stringType: text
+      default: ""

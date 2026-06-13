@@ -1,0 +1,20 @@
+name: lifx-scene-button
+components:
+  - id: main
+    capabilities:
+      - id: momentary
+        version: 1
+      - id: switch
+        version: 1
+    categories:
+      - name: Switch
+preferences:
+  - name: defaultTransition
+    title: "Default Transition Time (seconds)"
+    description: "Time to transition into the scene"
+    required: true
+    preferenceType: number
+    definition:
+      minimum: 0
+      maximum: 3600
+      default: 1.0

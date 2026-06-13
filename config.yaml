@@ -1,0 +1,4 @@
+name: "LIFX Scene Switch"
+packageKey: "lifx-scene-switch"
+permissions:
+  lan: {}
